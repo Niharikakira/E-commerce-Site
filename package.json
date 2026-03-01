@@ -1,0 +1,12 @@
+{
+  "name": "simple-shop-beginner-demo",
+  "version": "1.0.0",
+  "description": "A very simple ecommerce demo using HTML, CSS, JavaScript, and Bootstrap 5.",
+  "private": true,
+  "scripts": {
+    "start": "echo \"Open index.html in your browser.\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+
